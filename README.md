@@ -8,6 +8,18 @@ Built with **Django + Django REST Framework** (backend REST API) and
 **React + React Router** (frontend), using SQLite for local development and
 PostgreSQL in production via `DATABASE_URL`.
 
+## Live deployment
+
+- **Frontend (Vercel):** https://restaurant-management-system-rho-two.vercel.app
+- **Backend API (Render):** https://restaurant-management-api-yebg.onrender.com/api/foods/
+- **GitHub:** https://github.com/I-am-Nibir/restaurant-management-system
+
+> Note: the free Render backend uses SQLite and re-runs migrations + `seed_demo`
+> on every start, so demo data is recreated after a restart/redeploy and the
+> first request after idle may take a while to wake up. Set `DATABASE_URL` to a
+> PostgreSQL connection string for persistent production data. Demo logins are
+> listed under "Demo accounts" below.
+
 ## Features
 
 - **Authentication & roles** — register, login, logout (token auth, hashed passwords);
