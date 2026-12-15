@@ -17,10 +17,7 @@ services:
         value: .onrender.com
       - key: CORS_ALLOWED_ORIGINS
         sync: false
-      - key: DATABASE_URL
-        fromDatabase:
-          name: restaurant-management-db
-          property: connectionString
-databases:
-  - name: restaurant-management-db
-    plan: free
+      # No DATABASE_URL: falls back to SQLite. On Render's free tier the
+      # filesystem is ephemeral, so migrate + seed_demo run on every start
+      # and demo data is recreated. Set DATABASE_URL to a PostgreSQL
+      # connection string to use persistent PostgreSQL instead.
